@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="488" viewBox="0 0 760 488">
+  <defs>
+    <linearGradient id="cream" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset=".64" stop-color="#fff9dc"/><stop offset="1" stop-color="#ffdc97"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".05" y2="1">
+      <stop stop-color="#fff89e"/><stop offset=".24" stop-color="#ffdf55"/><stop offset=".6" stop-color="#ffc22a"/><stop offset="1" stop-color="#ff941b"/>
+    </linearGradient>
+    <g id="pocket" fill-rule="evenodd">
+      <path d="M60 55 Q61 48 68 47 L111 43 Q161 38 161 87 Q163 132 110 134 L114 178 L73 181 Z M104 78 L107 105 Q127 104 124 88 Q123 76 104 78Z"/>
+      <path d="M160 109 Q157 39 214 37 Q270 35 270 105 Q275 177 218 179 Q163 183 160 109Z M198 95 Q198 104 207 111 L201 139 L232 138 L224 111 Q233 105 233 94 A17.5 17.5 0 1 0 198 95Z"/>
+      <path d="M368 73 L337 88 Q333 72 324 73 Q311 73 313 107 Q313 138 328 137 Q337 136 341 121 L371 136 Q362 176 322 175 Q270 173 272 102 Q274 34 326 35 Q358 35 368 73Z"/>
+      <path d="M375 39 L415 38 L412 89 L438 34 L481 40 L445 101 L481 168 L435 177 L411 119 L411 173 L372 173Z"/>
+      <path d="M487 39 L573 44 L570 79 L525 77 L524 93 L560 94 L558 124 L522 121 L521 140 L569 142 L566 178 L480 173Z"/>
+      <path d="M580 43 L696 54 L690 94 L657 90 L649 185 L606 181 L614 86 L577 83Z"/>
+    </g>
+    <g id="heist">
+      <path d="M42 199 L102 195 L110 269 L130 267 L126 191 L186 189 L193 383 L137 389 L134 312 L114 314 L121 394 L60 400 Z"/>
+      <path d="M201 189 L320 187 L320 241 L257 242 L259 265 L309 264 L309 310 L260 312 L260 336 L324 331 L326 385 L205 389 Z"/>
+      <path d="M330 187 L401 187 L395 384 L334 384 Z"/>
+      <path d="M554 210 L528 257 Q511 241 488 240 Q473 240 475 251 Q475 258 503 267 Q559 282 554 328 Q548 395 465 389 Q433 387 401 368 L427 319 Q448 336 474 338 Q491 339 489 328 Q490 322 463 313 Q406 297 411 243 Q418 179 491 186 Q526 188 554 210Z"/>
+      <path d="M566 189 L720 202 L712 262 L667 258 L651 401 L585 394 L600 253 L556 249Z"/>
+    </g>
+    <path id="spark" d="M0 -33 Q4 -4 24 0 Q4 4 0 33 Q-4 4 -24 0 Q-4 -4 0 -33"/>
+  </defs>
+  <g transform="translate(5 1) rotate(-5 380 238) translate(0 12) scale(.985)" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="#080f29" stroke="#080f29" stroke-width="29">
+      <use xlink:href="#pocket" y="17"/><use xlink:href="#heist" y="23"/>
+    </g>
+    <g fill="#151438" stroke="#5773ac" stroke-width="29">
+      <use xlink:href="#heist" y="12"/><use xlink:href="#pocket"/>
+    </g>
+    <g fill="#171338" stroke="#171338" stroke-width="23">
+      <use xlink:href="#pocket" y="13"/><use xlink:href="#heist" y="18"/>
+      <use xlink:href="#pocket"/><use xlink:href="#heist"/>
+    </g>
+    <use xlink:href="#pocket" fill="#fc9657" stroke="#171338" stroke-width="5" y="12"/>
+    <use xlink:href="#pocket" fill="url(#cream)" stroke="#171338" stroke-width="6"/>
+    <use xlink:href="#heist" fill="#da4623" stroke="#171338" stroke-width="5" y="20"/>
+    <use xlink:href="#heist" fill="#fa711b" y="11"/>
+    <use xlink:href="#heist" fill="url(#gold)" stroke="#171338" stroke-width="8"/>
+    <path fill="#f5730f" opacity=".4" d="M58 317L116 330 118 391 63 395ZM138 331L187 340 190 381 140 385ZM207 343L320 353 322 381 209 385ZM337 353L393 353 391 380 338 380ZM416 354Q479 354 544 340Q530 384 477 384L435 378 407 366ZM596 330L655 316 647 395 590 390Z"/>
+    <path d="M74 65L85 63 M185 63Q201 45 224 53 M293 66L300 59 M389 51L402 50 M501 53L549 56 M593 56L641 61" fill="none" stroke="white" stroke-width="8"/>
+    <path d="M61 242L58 215 82 212 M143 211L149 205 168 204 M218 228L217 206 281 204 M348 227L347 204 378 203 M435 235Q448 200 488 203 M582 206L648 212" fill="none" stroke="#fffce0" stroke-width="10"/>
+    <path d="M64 260L66 275 M296 203L301 203 M349 243L349 250 M499 205L515 210 M662 214L676 215" fill="none" stroke="#fff8b8" stroke-width="7"/>
+    <g fill="#ffeb78" stroke="#151336" stroke-width="6">
+      <path d="M36 98 L16 85 21 69 42 84Z M40 122L15 120 14 105 39 111Z"/>
+      <path d="M683 323L728 301 737 322 681 338Z M681 354L724 346 724 364 678 365Z"/>
+    </g>
+    <g fill="#fffbdc">
+      <use xlink:href="#spark" transform="translate(53 190) scale(1.15)"/>
+      <use xlink:href="#spark" transform="translate(567 170) scale(.78)"/>
+      <use xlink:href="#spark" transform="translate(390 381) scale(.8)"/>
+      <use xlink:href="#spark" transform="translate(292 22) scale(.48)"/>
+    </g>
+  </g>
+</svg>

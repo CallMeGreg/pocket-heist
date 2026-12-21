@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 540 322" stroke="#10132c" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="paint" x1=".04" y1="0" x2=".18" y2="1">
+      <stop stop-color="#fff39a"/><stop offset=".29" stop-color="#ffd94d"/><stop offset=".64" stop-color="#ffaf21"/>
+      <stop offset=".9" stop-color="#ed701f"/><stop offset="1" stop-color="#b5372f"/>
+    </linearGradient>
+    <linearGradient id="window" x2=".27" y2="1">
+      <stop stop-color="#3d61a1"/><stop offset=".68" stop-color="#20386c"/><stop offset="1" stop-color="#131533"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".22" y2="1">
+      <stop stop-color="#b5d9ef"/><stop offset=".62" stop-color="#6d73a1"/><stop offset="1" stop-color="#333762"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="62" fill="#1b1936"/>
+      <circle r="50" fill="#13152f" stroke="#333456" stroke-width="5"/>
+      <circle r="36" fill="url(#rim)" stroke-width="7"/>
+      <circle r="19" fill="#ffc043" stroke-width="7"/>
+      <path d="M-50 -19Q-41 -47 -20 -51" stroke="#5e6090" stroke-width="6" fill="none"/>
+    </g>
+  </defs>
+  <path fill="#222344" d="M29 102Q27 48 80 44L354 44Q390 44 409 72L466 138L509 157Q523 162 523 200L520 257L38 265Q15 263 17 237Z"/>
+  <path fill="url(#paint)" d="M15 92Q15 36 74 36H354Q387 36 410 65L468 136L507 149Q522 157 520 185L515 239L487 254Q487 169 404 168Q331 169 322 255H210Q212 176 132 171Q61 169 43 252L15 236Z"/>
+  <path d="M50 58H276M284 58H300" stroke="#fff9ba" stroke-width="8"/>
+  <path d="M25 153H73L47 176H24Z M200 163H323L296 204H211Z M219 218H282L273 234H223Z" stroke="none" fill="#f07919"/>
+  <path d="M278 57H176L123 139H178L143 197 256 106H199Z" fill="#90303e" stroke="none"/>
+  <path d="M242 69H184L147 128H198L179 155 226 116H180Z" fill="#c9413d" stroke="none"/>
+  <path d="M283 59V224H306 M39 119V83Q39 71 52 71H107V119Z" fill="none" stroke="#944337" stroke-width="6"/>
+  <path d="M41 119V84Q41 72 53 72H106V119Z" fill="url(#window)" stroke-width="8"/>
+  <path d="M52 110L73 79H92L65 110Z" stroke="none" fill="#6eb4d5"/>
+  <path d="M309 61H361Q378 62 390 80L432 137H309Z" fill="url(#window)" stroke-width="9"/>
+  <path d="M318 68H356L414 129H382Z" fill="#6098cb" stroke="none"/>
+  <path d="M326 128Q308 107 327 89Q347 72 372 87Q387 96 390 117L384 132Z" fill="#ff5751" stroke-width="7"/>
+  <path d="M326 129Q337 97 387 104L401 132Z" fill="#fff7cc" stroke-width="7"/>
+  <path d="M333 118L356 108 388 111 397 130H341Z" fill="#151530" stroke="none"/>
+  <path d="M363 117L369 122 M384 117L388 122" stroke="white" stroke-width="6"/>
+  <path d="M307 163H330" stroke-width="9"/>
+  <path d="M415 137V119Q416 106 438 109Q458 110 456 125Q455 139 440 138Z" fill="url(#rim)" stroke-width="8"/>
+  <path d="M14 165H41V208H14Z" fill="#ff4855" stroke-width="8"/>
+  <path d="M16 219H54L45 257H10Z M478 220H532V250H485Z" fill="url(#rim)" stroke-width="8"/>
+  <path d="M486 171H520V202H492Z" fill="#fff8ad" stroke-width="7"/>
+  <path d="M81 31V20H265V31" fill="none"/>
+  <path d="M227 86H253M223 100H253" stroke="#f28a26" stroke-width="6"/>
+  <use xlink:href="#wheel" x="129" y="244"/><use xlink:href="#wheel" x="406" y="244"/>
+</svg>
