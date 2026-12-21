@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="ruby" x2=".3" y2="1">
+      <stop stop-color="#ff8960"/><stop offset=".52" stop-color="#ff3157"/><stop offset="1" stop-color="#c21353"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".32" y2="1">
+      <stop stop-color="#fff88d"/><stop offset=".44" stop-color="#ffbf23"/><stop offset="1" stop-color="#ff820d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="96" cy="97" r="88" stroke="#191332" stroke-width="10" fill="#9d1d4c"/>
+  <circle cx="96" cy="92" r="82" stroke="#ffd54a" stroke-width="6" fill="url(#ruby)"/>
+  <circle cx="96" cy="92" r="69" stroke="#fff4c7" stroke-width="22" stroke-dasharray="23 31.2" fill="none"/>
+  <circle cx="96" cy="92" r="55" fill="#522458" stroke="#ffde53" stroke-width="6"/>
+  <path d="M96 42L111 73 147 78 122 102 128 137 96 121 64 137 70 102 45 78 81 73Z" fill="url(#gold)" stroke="#231338" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M96 50L96 92 54 81 84 77Z" fill="#fffba7"/>
+  <path d="M42 6Q45 40 70 44Q46 47 42 86Q38 47 14 44Q38 40 42 6Z" fill="white"/>
+</svg>

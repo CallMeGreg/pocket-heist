@@ -1,0 +1,732 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2160" height="900" viewBox="0 0 2160 900" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pocket Heist — The velvet palace</title>
+  <desc>The dark proscenium is reserved for the prize at 1080,313. The game supplies the marquee label and locks.</desc>
+  <defs>
+    <!-- Use the boutique's finishes and marble, not a copy of the geometry. -->
+    <linearGradient id="brass" xlink:href="jewelry.svg#brass"/>
+    <linearGradient id="gilt" xlink:href="jewelry.svg#gilt"/>
+    <linearGradient id="spunGold" xlink:href="jewelry.svg#spunGold"/>
+    <linearGradient id="oldGold" xlink:href="jewelry.svg#oldGold"/>
+    <linearGradient id="blueMetal" xlink:href="jewelry.svg#blueMetal"/>
+    <linearGradient id="lacquer" xlink:href="jewelry.svg#lacquer"/>
+    <radialGradient id="cast" xlink:href="jewelry.svg#cast"/>
+    <radialGradient id="goldLight" xlink:href="jewelry.svg#goldLight"/>
+    <radialGradient id="coolLight" xlink:href="jewelry.svg#coolLight"/>
+    <radialGradient id="vignette" xlink:href="jewelry.svg#vignette"/>
+    <!-- librsvg resolves nested paint and shape references in the host document. -->
+    <linearGradient id="floor" xlink:href="jewelry.svg#floor"/>
+    <radialGradient id="lane" xlink:href="jewelry.svg#lane"/>
+    <radialGradient id="floorGold" xlink:href="jewelry.svg#floorGold"/>
+    <linearGradient id="wash" xlink:href="jewelry.svg#wash"/>
+    <linearGradient id="windowWash" xlink:href="jewelry.svg#windowWash"/>
+    <use id="tiles" xlink:href="jewelry.svg#tiles"/>
+    <use id="rows" xlink:href="jewelry.svg#rows"/>
+    <use id="joints" xlink:href="jewelry.svg#joints"/>
+    <use id="floorWing" xlink:href="jewelry.svg#floorWing"/>
+
+    <linearGradient id="palace" x2="0" y2="1">
+      <stop stop-color="#11112b"/><stop offset=".34" stop-color="#46225d"/>
+      <stop offset=".68" stop-color="#602048"/><stop offset="1" stop-color="#150f2b"/>
+    </linearGradient>
+    <linearGradient id="merlot" x1=".14" y1="0" x2=".7" y2="1">
+      <stop stop-color="#d15476"/><stop offset=".22" stop-color="#91214e"/>
+      <stop offset=".55" stop-color="#591439"/><stop offset=".8" stop-color="#33132f"/>
+      <stop offset="1" stop-color="#6f2351"/>
+    </linearGradient>
+    <linearGradient id="cherryWood">
+      <stop stop-color="#27122d"/><stop offset=".13" stop-color="#7e2749"/>
+      <stop offset=".25" stop-color="#aa3d5a"/><stop offset=".35" stop-color="#741c40"/>
+      <stop offset=".73" stop-color="#301330"/><stop offset=".91" stop-color="#631a3a"/>
+      <stop offset="1" stop-color="#30112a"/>
+    </linearGradient>
+    <linearGradient id="violetBar">
+      <stop stop-color="#281443"/><stop offset=".13" stop-color="#75488b"/>
+      <stop offset=".22" stop-color="#54316b"/><stop offset=".45" stop-color="#27113e"/>
+      <stop offset=".81" stop-color="#1e1336"/><stop offset="1" stop-color="#542664"/>
+    </linearGradient>
+    <radialGradient id="violetLight">
+      <stop stop-color="#e5c1ff"/><stop offset=".28" stop-color="#bd73f8" stop-opacity=".65"/>
+      <stop offset=".61" stop-color="#8c45ee" stop-opacity=".32"/><stop offset="1" stop-color="#7134ed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkLight">
+      <stop stop-color="#ffdccc"/><stop offset=".22" stop-color="#ff677d" stop-opacity=".86"/>
+      <stop offset=".5" stop-color="#f12273" stop-opacity=".38"/><stop offset="1" stop-color="#ee0d75" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bulbGlass" cx=".42" cy=".38" r=".61">
+      <stop stop-color="#fffef6"/><stop offset=".48" stop-color="#fff7af"/>
+      <stop offset=".74" stop-color="#ffc950"/><stop offset="1" stop-color="#fb7934"/>
+    </radialGradient>
+    <g id="bulb">
+      <circle cy="1" r="9.8" fill="#44152c" stroke="#c75d40" stroke-width="1.5"/>
+      <circle r="25" fill="url(#goldLight)" opacity=".92"/>
+      <circle r="7.6" fill="url(#bulbGlass)"/>
+      <ellipse cx="-1" cy="-1.9" rx="4.2" ry="3.7" fill="#fffef2"/>
+    </g>
+    <g id="fourLights">
+      <use xlink:href="#bulb"/>
+      <use xlink:href="#bulb" x="29"/>
+      <use xlink:href="#bulb" x="58"/>
+      <use xlink:href="#bulb" x="87"/>
+    </g>
+
+    <!-- Suit artwork is shared by the palace signs, reels, counters and cards. -->
+    <path id="spade" d="M0-42C-10-26-39-13-39 7C-39 26-19 33-6 19Q-7 30-16 37H16Q7 30 6 19C19 33 39 26 39 7C39-13 10-26 0-42Z"/>
+    <path id="heart" d="M0 38C-6 26-40 8-40-15C-40-36-15-45 0-25C15-45 40-36 40-15C40 8 6 26 0 38Z"/>
+    <path id="club" d="M0-39C-17-39-27-18-16-5C-37-9-49 18-31 29Q-17 36-6 22Q-7 33-15 39H15Q7 33 6 22Q17 36 31 29C49 18 37-9 16-5C27-18 17-39 0-39Z"/>
+    <path id="lozenge" d="M0-41Q15-17 34 0Q15 17 0 41Q-15 17-34 0Q-15-17 0-41Z"/>
+
+    <!-- The wall recedes behind the games: padded silk, lit columns, stepped fans. -->
+    <pattern id="tuft" patternUnits="userSpaceOnUse" width="88" height="118" x="6" y="6">
+      <path fill="none" stroke="#160d2e" stroke-width="6" d="M0 0 88 118M88 0 0 118"/>
+      <path fill="none" stroke="#b7567f" stroke-width="2" d="M0 4 86 118M88 4 2 118"/>
+      <circle cx="44" cy="59" r="6" fill="#1a0e29"/>
+      <circle cx="44" cy="59" r="3" fill="#ca6d70"/>
+    </pattern>
+    <radialGradient id="alcove" cy=".63" r=".61">
+      <stop stop-color="#8b306c"/><stop offset=".57" stop-color="#522153"/><stop offset="1" stop-color="#201035"/>
+    </radialGradient>
+    <path id="alcoveShape" d="M-191 426V192Q-191 111-106 106Q-64 43 0 43Q64 43 106 106Q191 111 191 192V426Z"/>
+    <g id="nightBooth">
+      <use xlink:href="#alcoveShape" fill="url(#alcove)" stroke="#140e2b" stroke-width="22"/>
+      <use xlink:href="#alcoveShape" fill="url(#tuft)" opacity=".48"/>
+      <use xlink:href="#alcoveShape" fill="none" stroke="url(#oldGold)" stroke-width="9"/>
+      <path fill="none" stroke="#da8467" stroke-width="2" d="M-179 420V193Q-179 124-100 118Q-61 56 0 56Q61 56 100 118Q179 124 179 193V420"/>
+      <path fill="none" stroke="#d24873" stroke-width="12" opacity=".23" d="M-162 265V193Q-162 138-90 134Q-54 73 0 73Q54 73 90 134Q162 138 162 193V265"/>
+      <path fill="none" stroke="#df618a" stroke-width="3.2" d="M-162 265V193Q-162 138-90 134Q-54 73 0 73Q54 73 90 134Q162 138 162 193V265"/>
+      <path fill="#ea9255" opacity=".53" d="M-125 172-66 164V172ZM-105 196-68 183V190ZM125 172 66 164V172ZM105 196 68 183V190Z"/>
+    </g>
+    <g id="column">
+      <path fill="#110d29" d="M-35 0H35V495H-35Z"/>
+      <path fill="url(#violetBar)" d="M-29 0H29V488H-29Z"/>
+      <path fill="none" stroke="#b56165" stroke-width="2.6" d="M-25 5V429M25 5V429"/>
+      <path fill="#150d29" d="M-17 96H17V373L0 392-17 373Z"/>
+      <path fill="url(#merlot)" stroke="#10132d" stroke-width="5"
+            d="M-39 0H39V64L32 79V99L0 137-32 99V79L-39 64Z"/>
+      <path fill="url(#oldGold)" d="M-39 60H39V68H-39ZM-34 78H34V85H-34ZM-30 92 0 113 30 92V99L0 133-30 99Z"/>
+      <path fill="none" stroke="#d6785d" stroke-width="3" d="M-23 10V47M-10 10V47M23 10V47M10 10V47"/>
+      <ellipse fill="url(#violetLight)" cy="209" rx="78" ry="155" opacity=".66"/>
+      <path fill="none" stroke="#9953d1" stroke-width="12" d="M-9 142V328M9 142V328"/>
+      <path fill="none" stroke="#efb2f9" stroke-width="4.6" d="M-9 142V328M9 142V328"/>
+      <path fill="url(#cherryWood)" stroke="#10132d" stroke-width="5" d="M-29 334 0 354 29 334V442L39 454V490H-39V454L-29 442Z"/>
+      <path fill="url(#oldGold)" d="M-27 340 0 362 27 340V350L0 377-27 350ZM-35 454H35V462H-35ZM-36 478H36V485H-36Z"/>
+    </g>
+    <linearGradient id="fanRay" x1=".24" y1="0" x2=".72" y2="1">
+      <stop stop-color="#e97589"/><stop offset=".33" stop-color="#90386f"/>
+      <stop offset=".76" stop-color="#491e59"/><stop offset="1" stop-color="#1e1138"/>
+    </linearGradient>
+    <g id="fanHalf">
+      <path fill="url(#fanRay)" stroke="#321239" stroke-width="4" d="M0 302-179 199-162 155-128 160-132 118-89 120-87 86-48 96-38 64 0 79Z"/>
+      <path fill="#3f1a51" d="M0 293-169 177-146 163ZM0 293-126 126-112 128ZM0 282-84 95-65 104ZM0 280-34 76-18 84Z"/>
+      <path fill="none" stroke="#e4996c" stroke-width="2.5" d="M-172 210-178 200-161 156-127 160-131 119-89 121-86 88-48 97-37 65 0 79M-128 161 0 299-88 122M-48 97 0 299"/>
+    </g>
+    <g id="slotWing">
+      <path fill="#241236" stroke="#140e2a" stroke-width="12"
+            d="M-188 420V113Q-188 88-145 85Q-85 79 0 20Q85 79 145 85Q188 88 188 113V420Z"/>
+      <path fill="none" stroke="url(#oldGold)" stroke-width="5"
+            d="M-188 334V113Q-188 88-145 85Q-85 79 0 20Q85 79 145 85Q188 88 188 113V334"/>
+      <use xlink:href="#fanHalf"/>
+      <use xlink:href="#fanHalf" transform="scale(-1 1)"/>
+      <ellipse cy="228" rx="268" ry="186" fill="url(#pinkLight)" opacity=".55"/>
+      <path fill="none" stroke="#ef71ae" stroke-width="3.5"
+            d="M-173 151V120Q-173 103-142 101Q-76 90 0 42Q76 90 142 101Q173 103 173 120V151"/>
+      <path fill="url(#merlot)" stroke="#140d2a" stroke-width="6" d="M-188 0H188V56Q125 59 0 0Q-125 59-188 56Z"/>
+      <path fill="none" stroke-width="3" stroke="#a86476" d="M-178 46Q-140 47-62 16M178 46Q140 47 62 16"/>
+    </g>
+    <g id="palaceWing">
+      <use xlink:href="#nightBooth" x="268"/>
+      <use xlink:href="#slotWing" x="653"/>
+      <use xlink:href="#column" x="63"/>
+      <use xlink:href="#column" x="460"/>
+      <use xlink:href="#column" x="846"/>
+    </g>
+
+    <!-- Proscenium, drawn about x=0. The marquee strip follows the three lobes. -->
+    <linearGradient id="theatreBrass" x1=".18" y1=".08" x2=".73" y2=".84">
+      <stop stop-color="#c46a42"/><stop offset=".14" stop-color="#ffca68"/>
+      <stop offset=".22" stop-color="#fff2a2"/><stop offset=".33" stop-color="#faac4e"/>
+      <stop offset=".55" stop-color="#8a363c"/><stop offset=".74" stop-color="#f79a45"/>
+      <stop offset=".84" stop-color="#ffe792"/><stop offset=".94" stop-color="#ffa54b"/>
+      <stop offset="1" stop-color="#a44945"/>
+    </linearGradient>
+    <linearGradient id="chase" x2="0" y2="1">
+      <stop stop-color="#4e1738"/><stop offset=".35" stop-color="#a6294b"/>
+      <stop offset=".48" stop-color="#812043"/><stop offset=".72" stop-color="#641234"/>
+      <stop offset="1" stop-color="#431331"/>
+    </linearGradient>
+    <linearGradient id="drape" x1=".08" y1=".23" x2=".84" y2=".67">
+      <stop stop-color="#fa7684"/><stop offset=".16" stop-color="#c33259"/>
+      <stop offset=".43" stop-color="#86123e"/><stop offset=".69" stop-color="#42112e"/>
+      <stop offset=".88" stop-color="#821548"/><stop offset="1" stop-color="#360c32"/>
+    </linearGradient>
+    <radialGradient id="wings" cx=".5" cy=".73" r=".54">
+      <stop stop-color="#381b52"/><stop offset=".33" stop-color="#231341"/>
+      <stop offset=".7" stop-color="#180f33"/><stop offset=".94" stop-color="#100d2b"/>
+      <stop offset="1" stop-color="#0d0c26"/>
+    </radialGradient>
+    <linearGradient id="theatreBeam" x1=".09" x2=".4" y2="1">
+      <stop stop-color="#ffb57b" stop-opacity=".27"/>
+      <stop offset=".51" stop-color="#cf669b" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#c280f6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stageFace" x2="0" y2="1">
+      <stop stop-color="#121129"/><stop offset=".49" stop-color="#291437"/>
+      <stop offset="1" stop-color="#180e2c"/>
+    </linearGradient>
+    <path id="arch" d="M-191 423V258C-214 227-207 177-153 183C-170 142-137 113-93 132C-66 101-35 90 0 90C35 90 66 101 93 132C137 113 170 142 153 183C207 177 214 227 191 258V423"/>
+    <clipPath id="within">
+      <use xlink:href="#arch"/>
+    </clipPath>
+    <g id="chaseLights">
+      <use xlink:href="#bulb" x="81" y="120"/>
+      <use xlink:href="#bulb" x="105" y="128"/>
+      <use xlink:href="#bulb" x="134" y="128"/>
+      <use xlink:href="#bulb" x="155" y="148"/>
+      <use xlink:href="#bulb" x="155" y="176"/>
+      <use xlink:href="#bulb" x="178" y="185"/>
+      <use xlink:href="#bulb" x="199" y="202"/>
+      <use xlink:href="#bulb" x="202" y="231"/>
+      <use xlink:href="#bulb" x="191" y="258"/>
+      <use xlink:href="#fourLights" transform="translate(191 287) rotate(90)"/>
+      <use xlink:href="#bulb" x="191" y="403"/>
+    </g>
+    <g id="wingFlare">
+      <path fill="url(#merlot)" stroke="#10132d" stroke-width="5" d="M-238 425V133L-207 139V85L-166 99V56L-124 71V30L-88 38V0H0V425Z"/>
+      <path fill="none" stroke="url(#gilt)" stroke-width="3"
+            d="M-229 425V144L-198 150V97L-157 111V69L-115 83V41L-79 49V0M-69 0V58L-106 50V94L-147 79V124L-188 108V162L-221 157V425"/>
+      <path fill="#1a102e" d="M-215 418V169L-181 174V126L-136 142V97L-96 112V68L-58 80V0H0V418Z"/>
+      <path fill="none" stroke="#d2598f" stroke-width="4.5" d="M-232 392V251M-182 76V0M-143 47V0M-39 0V45"/>
+      <path fill="#e985a2" d="M-34 124-211 0H-202ZM-59 86-140 0H-129ZM-33 81-84 0H-73Z" opacity=".44"/>
+    </g>
+    <g id="wingSilk">
+      <path fill="url(#theatreBeam)" d="M-98 133-145 397 73 395-69 133Z"/>
+      <path fill="url(#theatreBeam)" opacity=".56" d="M-131 129-129 396 32 403-118 133Z"/>
+      <path fill="url(#drape)" stroke="#140d29" stroke-width="4"
+            d="M-208 104H16Q-29 157-106 178Q-116 236-147 282Q-127 329-142 407L-224 420Z"/>
+      <path fill="#2a0d2d" d="M-182 140-46 114Q-78 165-127 173Q-125 227-159 269Q-133 314-157 401H-199Z"/>
+      <path fill="url(#drape)" d="M-175 168Q-118 156-87 139Q-124 174-152 174Q-142 213-161 254Z"/>
+      <path fill="#a92350" d="M-139 168Q-145 213-159 229L-154 178ZM-128 191Q-124 221-146 242ZM-145 289Q-132 317-151 367Z"/>
+      <path fill="none" stroke="#fa9758" stroke-width="2.8" d="M-152 274Q-120 222-113 173Q-65 166-23 136M-150 292Q-136 348-151 400"/>
+      <path fill="url(#gilt)" stroke="#29132b" stroke-width="3"
+            d="M-181 264Q-171 275-142 270L-136 287Q-160 293-185 282Z"/>
+      <path fill="none" stroke="#ffc165" stroke-width="3.4" d="M-146 279Q-118 280-127 332"/>
+      <path fill="url(#spunGold)" stroke="#30122e" stroke-width="2.3" d="M-132 322Q-139 334-138 347L-117 346Q-119 330-125 322Z"/>
+      <circle fill="url(#gilt)" stroke="#2a122a" stroke-width="2" cx="-128" cy="319" r="6.6"/>
+    </g>
+    <g id="crestSide">
+      <path fill="url(#theatreBrass)" stroke="#36132d" stroke-width="3"
+            d="M-21 11-55 6-68-5-49-2-66-19-34-10-59-37-24-21Z"/>
+      <path fill="#85323f" d="M-26 4-48-4-29-2ZM-47-18-26-12-22-7Z"/>
+    </g>
+    <g id="crest" transform="translate(0 123)">
+      <use xlink:href="#crestSide"/>
+      <use xlink:href="#crestSide" transform="scale(-1 1)"/>
+      <circle fill="url(#gilt)" r="47" stroke="#26122c" stroke-width="5"/>
+      <circle fill="url(#chase)" r="39" stroke="#692133" stroke-width="3"/>
+      <use xlink:href="#spade" transform="translate(0 -2) scale(.78)" fill="url(#gilt)" stroke="#501834" stroke-width="4"/>
+      <path fill="#fff1ac" d="M-21 7Q-25-1-5-19L-10-6Z"/>
+      <path fill="none" stroke="#fff1bb" stroke-width="3" d="M-43-7Q-38-36-12-42"/>
+    </g>
+    <g id="plinth">
+      <ellipse fill="url(#cast)" cy="422" rx="152" ry="19"/>
+      <path fill="url(#spunGold)" stroke="#10112c" stroke-width="4"
+            d="M-123 411H123V420Q109 434 0 434Q-109 434-123 420Z"/>
+      <ellipse fill="url(#gilt)" cy="412" rx="123" ry="13.5" stroke="#4b1229" stroke-width="3"/>
+      <path fill="url(#cherryWood)" stroke="#301330" stroke-width="3"
+            d="M-112 399H112V409Q108 421 0 421Q-108 421-112 409Z"/>
+      <ellipse fill="url(#theatreBrass)" cy="400" rx="113" ry="13.5" stroke="#30132a" stroke-width="3"/>
+      <ellipse fill="url(#merlot)" cy="400" rx="100" ry="9.4" stroke="#74212c" stroke-width="2"/>
+      <ellipse fill="url(#goldLight)" cy="398" rx="92" ry="8.6" opacity=".65"/>
+      <path fill="none" stroke="#fff6b2" stroke-width="3" d="M-103 405Q-76 414-2 413M5 413H23"/>
+    </g>
+    <g id="footlights">
+      <path fill="url(#cherryWood)" stroke="#140e2a" stroke-width="4"
+            d="M-223 429-143 437-168 489-224 484Z"/>
+      <path fill="url(#theatreBrass)" stroke="#4c1530" stroke-width="1.5"
+            d="M-207 439-164 444-185 454ZM-210 453-171 459-190 469ZM-212 470-181 473-203 481Z"/>
+      <path fill="none" stroke="#ffd782" stroke-width="3.3" d="M-153 446-169 480M-214 437-219 480"/>
+    </g>
+    <g id="stage">
+      <ellipse fill="url(#cast)" cy="507" rx="316" ry="43"/>
+      <ellipse fill="url(#cast)" cy="516" rx="238" ry="18"/>
+      <path fill="url(#lacquer)" stroke="#10132d" stroke-width="6"
+            d="M-222 478H222L237 499V508Q200 523 0 523Q-200 523-237 508V499Z"/>
+      <path fill="url(#spunGold)" stroke="#1c102a" stroke-width="3"
+            d="M-224 486Q0 508 224 486L236 498Q223 513 0 513Q-223 513-236 498Z"/>
+      <path fill="url(#stageFace)" stroke="#110e27" stroke-width="6"
+            d="M-221 423H221V486Q200 500 0 500Q-200 500-221 486Z"/>
+      <path fill="url(#merlot)" stroke="#160f2e" stroke-width="5"
+            d="M-230 416-214 399Q-186 391 0 391Q186 391 214 399L230 416V427Q205 440 0 440Q-205 440-230 427Z"/>
+      <path fill="url(#spunGold)" stroke="#28122d" stroke-width="2.7"
+            d="M-229 416Q-192 429 0 429Q192 429 229 416V429Q202 440 0 440Q-202 440-229 429Z"/>
+      <use xlink:href="#footlights"/>
+      <use xlink:href="#footlights" transform="scale(-1 1)"/>
+      <path fill="none" stroke="#b65365" stroke-width="3.5" d="M-156 487Q-103 492 0 492Q103 492 156 487"/>
+      <path fill="none" stroke="#ffc574" stroke-width="2.4" d="M-213 496Q-145 508-17 508M-10 508H42"/>
+      <use xlink:href="#plinth"/>
+    </g>
+    <g id="theatre" transform="translate(1080 0)">
+      <use xlink:href="#wingFlare"/>
+      <use xlink:href="#wingFlare" transform="scale(-1 1)"/>
+      <ellipse fill="url(#violetLight)" rx="271" ry="181" cy="124" opacity=".53"/>
+      <use xlink:href="#arch" fill="url(#wings)" stroke="#120d2a" stroke-width="66"/>
+      <g clip-path="url(#within)">
+        <use xlink:href="#arch" fill="url(#wings)"/>
+        <use xlink:href="#wingSilk"/>
+        <use xlink:href="#wingSilk" transform="scale(-1 1)"/>
+        <ellipse cy="382" rx="167" ry="71" fill="url(#pinkLight)" opacity=".22"/>
+      </g>
+      <g fill="none">
+        <use xlink:href="#arch" stroke="url(#theatreBrass)" stroke-width="55"/>
+        <use xlink:href="#arch" stroke="#551532" stroke-width="42"/>
+        <use xlink:href="#arch" stroke="#fd8652" stroke-width="36"/>
+        <use xlink:href="#arch" stroke="url(#chase)" stroke-width="31"/>
+      </g>
+      <use xlink:href="#chaseLights"/>
+      <use xlink:href="#chaseLights" transform="scale(-1 1)"/>
+      <use xlink:href="#crest"/>
+      <use xlink:href="#stage"/>
+    </g>
+
+    <!-- Enamel games. Cabinet fill and neon (currentColor) vary per machine. -->
+    <linearGradient id="rubyPaint" x1=".15" y1=".07" x2=".63" y2=".94">
+      <stop stop-color="#ff8979"/><stop offset=".14" stop-color="#d83257"/>
+      <stop offset=".36" stop-color="#931b45"/><stop offset=".46" stop-color="#ff5261"/>
+      <stop offset=".57" stop-color="#be1e4a"/><stop offset=".83" stop-color="#521332"/>
+      <stop offset="1" stop-color="#ad284b"/>
+    </linearGradient>
+    <linearGradient id="jadePaint" x1=".14" y1=".07" x2=".66" y2=".94">
+      <stop stop-color="#70e4ee"/><stop offset=".13" stop-color="#1cabb8"/>
+      <stop offset=".37" stop-color="#165675"/><stop offset=".46" stop-color="#27cad0"/>
+      <stop offset=".61" stop-color="#0f7284"/><stop offset=".82" stop-color="#112949"/>
+      <stop offset="1" stop-color="#27738d"/>
+    </linearGradient>
+    <linearGradient id="irisPaint" x1=".17" y1=".04" x2=".69" y2=".94">
+      <stop stop-color="#b595ff"/><stop offset=".21" stop-color="#7555ca"/>
+      <stop offset=".35" stop-color="#3d287a"/><stop offset=".49" stop-color="#9666ee"/>
+      <stop offset=".6" stop-color="#673db0"/><stop offset=".83" stop-color="#281844"/>
+      <stop offset="1" stop-color="#574195"/>
+    </linearGradient>
+    <linearGradient id="rosePaint" x1=".12" y1=".02" x2=".6" y2=".9">
+      <stop stop-color="#ff8ba9"/><stop offset=".23" stop-color="#ca3481"/>
+      <stop offset=".36" stop-color="#791862"/><stop offset=".48" stop-color="#f14b89"/>
+      <stop offset=".63" stop-color="#92255f"/><stop offset=".82" stop-color="#411337"/>
+      <stop offset="1" stop-color="#af366a"/>
+    </linearGradient>
+    <linearGradient id="drum" x2="0" y2="1">
+      <stop stop-color="#7a445a"/><stop offset=".13" stop-color="#e3a87b"/>
+      <stop offset=".31" stop-color="#ffe7a7"/><stop offset=".52" stop-color="#fff4cf"/>
+      <stop offset=".79" stop-color="#f3c796"/><stop offset="1" stop-color="#844968"/>
+    </linearGradient>
+    <linearGradient id="reelGlass" x2="0" y2="1">
+      <stop stop-color="#fffdf0" stop-opacity=".63"/><stop offset=".36" stop-color="#fff7bb" stop-opacity="0"/>
+      <stop offset=".84" stop-color="#d9557a" stop-opacity=".06"/><stop offset="1" stop-color="#581e47" stop-opacity=".45"/>
+    </linearGradient>
+    <radialGradient id="cherry" cx=".28" cy=".2" r=".84">
+      <stop stop-color="#ffbf8e"/><stop offset=".27" stop-color="#ff5358"/>
+      <stop offset=".51" stop-color="#fa1749"/><stop offset=".85" stop-color="#a00c44"/>
+      <stop offset="1" stop-color="#e83564"/>
+    </radialGradient>
+    <linearGradient id="leaf" x2=".3" y2="1">
+      <stop stop-color="#d6ec5f"/><stop offset=".45" stop-color="#4dc465"/><stop offset="1" stop-color="#127464"/>
+    </linearGradient>
+    <g id="fruit">
+      <path fill="url(#cherry)" stroke="#42132d" stroke-width="4"
+            d="M0-17C-24-26-31 19-3 21C21 24 30-24 0-17Z"/>
+      <ellipse fill="#fff5cd" cx="-10" cy="-6" rx="5.9" ry="4.1" transform="rotate(-38 -10 -6)"/>
+      <path stroke="#fb7797" stroke-width="2" fill="none" d="M13 8Q9 15 1 16"/>
+    </g>
+    <g id="cherries">
+      <path fill="none" stroke="#17182d" stroke-width="8" d="M-20 2Q2-6 10-35Q27-13 18 10"/>
+      <path fill="none" stroke="#80c457" stroke-width="4" d="M-20 2Q2-6 10-35Q27-13 18 10"/>
+      <path fill="url(#leaf)" stroke="#12233a" stroke-width="3.5" d="M9-29Q-13-42-35-16Q-9-8 9-29Z"/>
+      <path fill="#acdf60" d="M-30-18Q-9-23 1-28Q-12-28-30-18Z"/>
+      <use xlink:href="#fruit" x="-20" y="8"/>
+      <use xlink:href="#fruit" x="18" y="14"/>
+    </g>
+    <g id="bell" stroke="#571d35" stroke-width="4">
+      <circle cy="-28" r="8" fill="url(#gilt)"/>
+      <circle cy="25" r="10.5" fill="url(#brass)"/>
+      <path fill="url(#spunGold)" d="M-32 14Q-24 6-23-8Q-20-27 0-27Q20-27 23-8Q24 6 32 14Z"/>
+      <path fill="url(#gilt)" d="M-30 11H30Q38 13 37 22Q0 30-37 22Q-38 13-30 11Z"/>
+      <path fill="#fff7bd" stroke="none" d="M-16-7Q-15-18-6-19L-11 4H-20Z"/>
+    </g>
+    <g id="star">
+      <path fill="url(#gilt)" stroke="#862845" stroke-width="4" d="M0-40 12-14 40-10 20 10 25 38 0 24-25 38-20 10-40-10-12-14Z"/>
+      <path fill="#fff7a2" d="M0-31V2L-16 8-9-9ZM-32-8-7-11 0 2Z"/>
+      <path fill="#c66632" d="M0 2 33-8 16 9 20 30Z"/>
+    </g>
+    <g id="redPip">
+      <use xlink:href="#heart" fill="url(#cherry)" stroke="#85213c" stroke-width="4"/>
+      <path fill="#ffecce" d="M-32-13Q-31-30-15-29L-24-13Z"/>
+    </g>
+    <g id="bluePip">
+      <use xlink:href="#spade" fill="url(#blueMetal)" stroke="#221534" stroke-width="5"/>
+      <path fill="#a7bcff" d="M-29 0Q-24-11-8-22L-18 2Z"/>
+    </g>
+    <g id="greenPip">
+      <use xlink:href="#club" fill="url(#jadePaint)" stroke="#0c2747" stroke-width="5"/>
+      <path fill="#b5ffee" d="M-12-16Q-10-28 2-31L-6-14Z"/>
+    </g>
+    <g id="lever">
+      <path fill="url(#gilt)" stroke="#10132d" stroke-width="4" d="M80 338 96 333H107V368H96L80 363Z"/>
+      <path fill="none" stroke="#10132d" stroke-width="15" d="M101 350 116 287"/>
+      <path fill="none" stroke="#dc8443" stroke-width="8" d="M101 350 116 287"/>
+      <path fill="none" stroke="#ffe281" stroke-width="3" d="M99 350 114 287"/>
+      <circle fill="url(#cherry)" stroke="#10132d" stroke-width="4" cx="116" cy="282" r="15.5"/>
+      <ellipse fill="#fff3bd" cx="111" cy="276" rx="4.8" ry="3.3" transform="rotate(-32 111 276)"/>
+    </g>
+    <g id="sideRail">
+      <path fill="url(#spunGold)" stroke="#10132d" stroke-width="3" d="M-91 264-77 259V358L-88 365-92 354Z"/>
+      <path fill="#331331" d="M-88 273H-82V348H-88Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="3.8" d="M-85 277V343"/>
+    </g>
+    <g id="headerDome">
+      <path stroke="#10132d" stroke-width="5.5" d="M-92 264Q-95 229-64 218Q-47 184 0 184Q47 184 64 218Q95 229 92 264Z"/>
+      <path fill="url(#lacquer)" stroke="url(#gilt)" stroke-width="5"
+            d="M-83 259Q-81 232-54 225Q-36 194 0 194Q36 194 54 225Q81 232 83 259Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="3.7"
+            d="M-74 253Q-68 236-49 233Q-30 202 0 202Q30 202 49 233Q68 236 74 253"/>
+      <use xlink:href="#bulb" transform="translate(-62 236) scale(.68)"/>
+      <use xlink:href="#bulb" transform="translate(-45 221) scale(.68)"/>
+      <use xlink:href="#bulb" transform="translate(62 236) scale(.68)"/>
+      <use xlink:href="#bulb" transform="translate(45 221) scale(.68)"/>
+      <path fill="none" stroke="#ffdf93" stroke-width="2.8" d="M-53 208Q-37 188-5 188"/>
+    </g>
+    <g id="headerSteps">
+      <path stroke="#10132d" stroke-width="6" d="M-93 269V228L-63 229V206H-36V189H36V206H63V229L93 228V269Z"/>
+      <path fill="url(#lacquer)" stroke="url(#gilt)" stroke-width="4.5" d="M-83 261V237H-54V215H-28V198H28V215H54V237H83V261Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="4" d="M-72 255V246H-45V224H-31M72 255V246H45V224H31"/>
+      <path fill="url(#theatreBrass)" d="M-77 254-36 243-41 253ZM77 254 36 243 41 253Z"/>
+    </g>
+    <g id="oneReel">
+      <rect fill="url(#drum)" stroke="#1e1026" stroke-width="3" x="-22" y="281" width="44" height="61" rx="6"/>
+      <path fill="#fff1ca" opacity=".46" d="M-18 293H-15V331H-18Z"/>
+    </g>
+    <g id="payTray">
+      <path fill="url(#theatreBrass)" stroke="#170e27" stroke-width="4"
+            d="M-54 413Q0 406 54 413L60 461Q58 469 50 470Q0 475-50 470Q-58 469-60 461Z"/>
+      <path fill="#17102a" d="M-47 419Q0 414 47 419L52 457Q0 463-52 457Z"/>
+      <path fill="url(#blueMetal)" d="M-45 432-29 446H29L45 432V454H-45Z"/>
+      <path fill="none" stroke="#573843" stroke-width="4" d="M-33 426H33"/>
+      <g fill="url(#gilt)" stroke="#66333c" stroke-width="2.5">
+        <ellipse cx="-24" cy="449" rx="17" ry="5"/>
+        <ellipse cx="3" cy="447" rx="16" ry="5"/>
+        <ellipse cx="25" cy="451" rx="18" ry="5"/>
+      </g>
+      <path fill="url(#spunGold)" stroke="#451b2c" stroke-width="2"
+            d="M-57 451Q0 457 57 451L53 465Q0 471-53 465Z"/>
+      <path fill="#fff4b3" d="M-47 454-16 455-25 459H-43Z"/>
+    </g>
+    <g id="controls">
+      <path fill="url(#lacquer)" stroke="#10132d" stroke-width="4" d="M-88 354H88L96 377V393Q0 407-96 393V377Z"/>
+      <path fill="url(#blueMetal)" stroke="#19112d" stroke-width="3.6" d="M-87 355H87L95 378Q0 386-95 378Z"/>
+      <path fill="none" stroke="#ffca77" stroke-width="3.4" d="M-91 385Q0 393 91 385"/>
+      <path fill="#12122a" stroke="#edb667" stroke-width="2.4" d="M-72 365H-21V373H-74Z"/>
+      <g stroke="#21132e" stroke-width="3">
+        <ellipse cy="371" cx="14" rx="15" ry="7" fill="#611634"/>
+        <ellipse cy="366" cx="14" rx="14" ry="6.3" fill="url(#cherry)"/>
+        <ellipse cy="371" cx="54" rx="17" ry="7" fill="#7e3b31"/>
+        <ellipse cy="366" cx="54" rx="16" ry="6.5" fill="url(#gilt)"/>
+      </g>
+      <path fill="none" stroke="#fff3ab" stroke-width="2" d="M6 365H12M45 365H53"/>
+    </g>
+    <g id="machine">
+      <ellipse cy="505" rx="128" ry="32" fill="url(#cast)"/>
+      <ellipse cy="515" rx="109" ry="16" fill="url(#cast)"/>
+      <path fill="url(#lacquer)" stroke="#10132d" stroke-width="6" d="M-88 463H88V490L97 499V510Q0 517-97 510V499L-88 490Z"/>
+      <path fill="url(#oldGold)" d="M-89 493Q0 501 89 493L94 500Q0 508-94 500Z"/>
+      <path stroke="#10132d" stroke-width="5.6" d="M-85 248H85L90 318 86 483Q0 497-86 483L-90 318Z"/>
+      <path fill="#180e2a" opacity=".48" d="M-86 378H86V413Q0 393-86 415ZM-86 481-86 431-75 475Q0 485 84 466V483Q0 494-86 481Z"/>
+      <path fill="none" stroke="#1b1029" stroke-width="11" d="M-71 418V466M71 418V466"/>
+      <path fill="none" stroke="currentColor" stroke-width="4" d="M-71 418V466M71 418V466"/>
+      <use xlink:href="#payTray"/>
+      <use xlink:href="#sideRail"/>
+      <use xlink:href="#sideRail" transform="scale(-1 1)"/>
+      <rect x="-76" y="272" width="152" height="79" rx="13" fill="url(#theatreBrass)" stroke="#231129" stroke-width="4"/>
+      <rect x="-69" y="278" width="138" height="67" rx="9" fill="#1c0d28"/>
+      <use xlink:href="#oneReel" x="-44"/>
+      <use xlink:href="#oneReel"/>
+      <use xlink:href="#oneReel" x="44"/>
+      <use xlink:href="#controls"/>
+    </g>
+    <g id="lintel">
+      <path fill="url(#brass)" stroke="#18102a" stroke-width="3.5" d="M-93 257Q0 250 93 257V268Q0 263-93 268Z"/>
+      <path fill="#fff4ad" d="M-87 258Q-56 255-31 257L-51 260H-87Z"/>
+    </g>
+    <g id="reelShine">
+      <rect fill="url(#reelGlass)" x="-66" y="283" width="132" height="57" rx="6"/>
+      <path fill="#fff9d6" opacity=".34" d="M-64 310-46 285H-26L-62 335ZM1 340 44 284H52L12 340Z"/>
+    </g>
+    <g id="cherryGame" color="#ff8295" fill="url(#rubyPaint)" transform="translate(710 0)">
+      <use xlink:href="#lever"/>
+      <use xlink:href="#machine"/>
+      <use xlink:href="#headerDome"/>
+      <ellipse fill="url(#pinkLight)" cy="228" rx="70" ry="44" opacity=".71"/>
+      <use xlink:href="#cherries" transform="translate(0 226) scale(.86)"/>
+      <use xlink:href="#lintel"/>
+      <use xlink:href="#cherries" transform="translate(-44 311) scale(.42)"/>
+      <use xlink:href="#redPip" transform="translate(0 311) scale(.41)"/>
+      <use xlink:href="#cherries" transform="translate(44 311) scale(.42)"/>
+      <use xlink:href="#reelShine"/>
+    </g>
+    <g id="bellGame" color="#71f8ee" fill="url(#jadePaint)" transform="translate(1450 0) scale(-1 1)">
+      <use xlink:href="#lever"/>
+      <use xlink:href="#machine"/>
+      <use xlink:href="#headerDome"/>
+      <ellipse fill="url(#coolLight)" cy="228" rx="70" ry="44" opacity=".48"/>
+      <use xlink:href="#bell" transform="translate(0 226) rotate(12) scale(.89)"/>
+      <use xlink:href="#lintel"/>
+      <use xlink:href="#bell" transform="translate(-44 311) scale(.43)"/>
+      <use xlink:href="#bluePip" transform="translate(0 311) scale(.41)"/>
+      <use xlink:href="#bell" transform="translate(44 311) scale(.43)"/>
+      <use xlink:href="#reelShine"/>
+    </g>
+    <g id="starGame" color="#d79bff" fill="url(#irisPaint)" transform="translate(543 96) scale(.81 .78)">
+      <use xlink:href="#machine"/>
+      <use xlink:href="#headerSteps"/>
+      <use xlink:href="#star" transform="translate(0 225) scale(.8)"/>
+      <use xlink:href="#lintel"/>
+      <use xlink:href="#star" transform="translate(-44 311) scale(.41)"/>
+      <use xlink:href="#star" transform="translate(0 311) scale(.41)"/>
+      <use xlink:href="#bluePip" transform="translate(44 311) scale(.41)"/>
+      <use xlink:href="#reelShine"/>
+    </g>
+    <g id="heartGame" color="#ff99af" fill="url(#rosePaint)" transform="translate(1617 96) scale(.81 .78)">
+      <use xlink:href="#machine"/>
+      <use xlink:href="#headerSteps"/>
+      <use xlink:href="#redPip" transform="translate(0 226) scale(.75)"/>
+      <use xlink:href="#lintel"/>
+      <use xlink:href="#greenPip" transform="translate(-44 311) scale(.42)"/>
+      <use xlink:href="#redPip" transform="translate(0 311) scale(.41)"/>
+      <use xlink:href="#cherries" transform="translate(44 311) scale(.41)"/>
+      <use xlink:href="#reelShine"/>
+    </g>
+
+    <!-- Felt, ribbed mahogany and the two low gaming tables -->
+    <radialGradient id="baize" cy=".42" r=".57">
+      <stop stop-color="#269989"/><stop offset=".71" stop-color="#185566"/>
+      <stop offset="1" stop-color="#132c4b"/>
+    </radialGradient>
+    <g id="tableLeg">
+      <path fill="url(#cherryWood)" stroke="#10132d" stroke-width="6"
+            d="M-161 421H-89L-105 460Q-122 475-105 488L-106 503H-166L-169 489Q-142 475-161 421Z"/>
+      <path fill="url(#oldGold)" stroke="#21132e" stroke-width="3.2"
+            d="M-167 487H-106L-105 497H-169ZM-156 447-107 454-109 465-153 460Z"/>
+      <path fill="none" stroke="#d88256" stroke-width="2.6" d="M-143 465-144 479M-130 467-131 480"/>
+    </g>
+    <g id="cardTable">
+      <ellipse fill="url(#cast)" rx="238" ry="28" cy="502"/>
+      <use xlink:href="#tableLeg"/>
+      <use xlink:href="#tableLeg" transform="scale(-1 1)"/>
+      <path fill="url(#cherryWood)" stroke="#10132d" stroke-width="6"
+            d="M-186 409H186V433Q179 464 0 471Q-179 464-186 433Z"/>
+      <path fill="url(#spunGold)" d="M-182 429Q-167 449 0 455Q167 449 182 429V437Q153 462 0 465Q-153 462-182 437Z"/>
+      <path fill="url(#merlot)" stroke="#10132d" stroke-width="5"
+            d="M-200 398H200V415Q175 444 0 446Q-175 444-200 415Z"/>
+      <ellipse fill="url(#cherryWood)" stroke="#10132d" stroke-width="5" rx="200" ry="35" cy="398"/>
+      <ellipse fill="url(#baize)" stroke="url(#gilt)" stroke-width="3.6" rx="179" ry="25" cy="397"/>
+      <path fill="none" stroke="#d97973" stroke-width="3.3" d="M-181 412Q-152 429-29 429M-21 430H6"/>
+      <path fill="none" stroke="#883b53" stroke-width="3.7" d="M-158 411-174 418M158 411 174 418M-89 420-96 429M89 420 96 429"/>
+    </g>
+    <linearGradient id="rouletteRim" x1=".22" y1=".16" x2=".79" y2=".82">
+      <stop stop-color="#7f2a44"/><stop offset=".22" stop-color="#d7645e"/>
+      <stop offset=".41" stop-color="#772139"/><stop offset=".69" stop-color="#45152f"/>
+      <stop offset=".93" stop-color="#a43348"/><stop offset="1" stop-color="#4a112d"/>
+    </linearGradient>
+    <radialGradient id="rouletteWell" cy=".68" r=".66">
+      <stop stop-color="#ed7950"/><stop offset=".57" stop-color="#a8343a"/>
+      <stop offset=".86" stop-color="#601832"/><stop offset="1" stop-color="#3f132c"/>
+    </radialGradient>
+    <path id="pocket" d="M0-122A122 122 0 0 1 31.58-117.84L22.26-83.07A86 86 0 0 0 0-86Z"/>
+    <g id="threePockets">
+      <use xlink:href="#pocket"/>
+      <use xlink:href="#pocket" transform="rotate(30)"/>
+      <use xlink:href="#pocket" transform="rotate(60)"/>
+    </g>
+    <g id="rouletteTrack" transform="scale(1 .57)">
+      <circle fill="url(#theatreBrass)" stroke="#10132d" stroke-width="6" r="154"/>
+      <circle fill="url(#rouletteRim)" stroke="#6b1b32" stroke-width="3" r="145"/>
+      <circle fill="url(#gilt)" stroke="#47122b" stroke-width="5" r="132"/>
+      <circle fill="#14132d" stroke="#b3643b" stroke-width="3.2" r="122"/>
+      <g fill="#d62d48" stroke="#edaf6d" stroke-width="2.3">
+        <use xlink:href="#threePockets"/>
+        <use xlink:href="#threePockets" transform="rotate(90)"/>
+        <use xlink:href="#threePockets" transform="rotate(180)"/>
+        <use xlink:href="#threePockets" transform="rotate(270)"/>
+        <use xlink:href="#pocket" transform="rotate(15)" fill="#23be83"/>
+      </g>
+      <circle fill="url(#gilt)" stroke="#45132c" stroke-width="4" r="87"/>
+      <circle fill="url(#rouletteWell)" stroke="#853337" stroke-width="3" r="78"/>
+      <circle fill="none" stroke="#ffaf61" stroke-width="2.5" r="63"/>
+      <path fill="none" stroke="#fff4ab" stroke-width="4.6" d="M-140-52Q-105-135-19-148M41 141Q105 124 130 74"/>
+    </g>
+    <g id="pin">
+      <circle r="7.4" fill="url(#gilt)" stroke="#25102c" stroke-width="3"/>
+      <ellipse cx="-2" cy="-3" rx="2.7" ry="1.7" fill="#fffcc2"/>
+    </g>
+    <g id="spindle">
+      <ellipse cy="12" rx="65" ry="23" fill="url(#cast)"/>
+      <path fill="url(#spunGold)" stroke="#33132c" stroke-width="3.8"
+            d="M-44 6H44V15Q44 28 0 28Q-44 28-44 15Z"/>
+      <ellipse cy="7" rx="44" ry="13" fill="url(#gilt)" stroke="#601c2e" stroke-width="3"/>
+      <path fill="url(#spunGold)" stroke="#27112a" stroke-width="4"
+            d="M-32 5Q-6-4-10-25L-15-38H15L10-25Q6-4 32 5Q3 20-32 5Z"/>
+      <path fill="none" stroke="#27122a" stroke-width="12" d="M-49-24 49-53M-24-59 24-18"/>
+      <path fill="none" stroke="#e28e44" stroke-width="6.5" d="M-49-24 49-53M-24-59 24-18"/>
+      <path fill="none" stroke="#ffe391" stroke-width="2.4" d="M-49-26 49-55M-24-61 24-20"/>
+      <use xlink:href="#pin" x="-49" y="-24"/>
+      <use xlink:href="#pin" x="49" y="-53"/>
+      <use xlink:href="#pin" x="-24" y="-59"/>
+      <use xlink:href="#pin" x="24" y="-18"/>
+      <path fill="url(#spunGold)" stroke="#2d1329" stroke-width="3.4"
+            d="M-11-36Q-15-42-8-47V-57H8V-47Q15-42 11-36Q0-30-11-36Z"/>
+      <use xlink:href="#pin" transform="translate(0 -61) scale(1.42)"/>
+    </g>
+    <g id="roulette" transform="translate(323 312) scale(.95 1)">
+      <ellipse fill="url(#cast)" cy="89" rx="177" ry="23"/>
+      <path fill="url(#cherryWood)" stroke="#10132d" stroke-width="5"
+            d="M-155 0H155Q147 106 0 103Q-147 106-155 0Z"/>
+      <use xlink:href="#rouletteTrack"/>
+      <path fill="none" stroke="#f59058" stroke-width="2.4" d="M-99 73Q-50 99 32 93"/>
+      <use xlink:href="#spindle"/>
+      <ellipse fill="#28182d" cx="95" cy="28" rx="14" ry="6"/>
+      <circle cx="95" cy="20" r="10" fill="url(#drum)" stroke="#412439" stroke-width="2.5"/>
+      <circle cx="92" cy="16" r="3" fill="#fffde3"/>
+    </g>
+
+    <!-- Fan of oversized gilded playing cards -->
+    <linearGradient id="paper" x1=".2" y1=".09" x2=".81" y2=".94">
+      <stop stop-color="#ffe6a7"/><stop offset=".21" stop-color="#fcd6a4"/>
+      <stop offset=".52" stop-color="#e8ab96"/><stop offset=".82" stop-color="#aa697e"/>
+      <stop offset="1" stop-color="#7e4865"/>
+    </linearGradient>
+    <g id="card">
+      <rect fill="#582341" stroke="#10132d" stroke-width="5" x="-68" y="-89" width="136" height="190" rx="15"/>
+      <rect fill="url(#gilt)" stroke="#341431" stroke-width="3.8" x="-67" y="-95" width="134" height="190" rx="14"/>
+      <rect fill="url(#paper)" stroke="#a04b47" stroke-width="2.5" x="-60" y="-88" width="120" height="176" rx="9"/>
+      <path fill="#fff4be" opacity=".32" d="M-58 13 32-87H50L-58 38ZM-58 52 59-78V-65L-58 63Z"/>
+      <path fill="none" stroke="#ac6260" stroke-width="2" d="M-52-36V76H9M52 36V-76H-9"/>
+      <path fill="none" stroke="#fff4be" stroke-width="2.8" d="M-62-35V-81Q-61-90-51-90H16"/>
+    </g>
+    <g id="cards" transform="translate(1849 386) scale(.95 1)">
+      <ellipse fill="url(#cast)" cy="1" rx="148" ry="22"/>
+      <g transform="rotate(27) translate(10 -96)">
+        <use xlink:href="#card"/>
+        <use xlink:href="#lozenge" fill="url(#rubyPaint)" stroke="#941844" stroke-width="2.8" transform="scale(1.17)"/>
+        <use xlink:href="#lozenge" fill="#b21647" transform="translate(40 -65) scale(.32)"/>
+      </g>
+      <g transform="rotate(-27) translate(-10 -96)">
+        <use xlink:href="#card"/>
+        <use xlink:href="#redPip" transform="scale(1.1)"/>
+        <use xlink:href="#heart" fill="#a70f3d" transform="translate(-40 -65) scale(.33)"/>
+      </g>
+      <g transform="rotate(-5) translate(-9 -79)">
+        <use xlink:href="#card"/>
+        <use xlink:href="#bluePip" transform="scale(1.08)"/>
+        <use xlink:href="#spade" fill="#2c204b" transform="translate(-40 -66) scale(.31)"/>
+        <use xlink:href="#spade" fill="#2c204b" transform="translate(40 66) rotate(180) scale(.31)"/>
+        <path fill="none" stroke="#f09052" stroke-width="1.8" d="M-43 45 0 67 31 52M-32-52 0-67 43-45"/>
+      </g>
+    </g>
+
+    <!-- Stacked clay chips, with an inlaid edge visible even on narrow crops. -->
+    <g id="chip">
+      <circle r="33" stroke="#15132d" stroke-width="3"/>
+      <circle r="27.7" fill="none" stroke="#ffe2af" stroke-width="8.7" stroke-dasharray="10 11.76" stroke-linecap="butt"/>
+      <circle r="21" fill="#181630" fill-opacity=".36" stroke="#ffc984" stroke-width="2.2"/>
+      <use xlink:href="#spade" transform="scale(.37)" fill="#ffe7bd"/>
+    </g>
+    <g id="chipRim">
+      <path stroke="#19122c" stroke-width="3" d="M-33 0Q0 12 33 0V11Q31 18 0 18Q-31 18-33 11Z"/>
+      <path fill="#fed8b1" d="M-27 4-19 6V14L-27 12ZM-4 7H6V16H-4ZM23 6 29 4V12L23 14Z"/>
+    </g>
+    <g id="shortPile">
+      <ellipse fill="url(#cast)" cy="-1" rx="49" ry="12"/>
+      <use xlink:href="#chipRim" y="-18"/>
+      <use xlink:href="#chipRim" x="-1" y="-29"/>
+      <use xlink:href="#chipRim" x="1" y="-40"/>
+      <use xlink:href="#chip" transform="translate(1 -40) scale(1 .26)"/>
+    </g>
+    <g id="tallPile">
+      <ellipse fill="url(#cast)" cy="-1" rx="49" ry="12"/>
+      <use xlink:href="#chipRim" y="-18"/>
+      <use xlink:href="#chipRim" x="-1" y="-29"/>
+      <use xlink:href="#chipRim" x="1" y="-40"/>
+      <use xlink:href="#chipRim" x="1" y="-51"/>
+      <use xlink:href="#chipRim" x="-1" y="-62"/>
+      <use xlink:href="#chipRim" y="-73"/>
+      <use xlink:href="#chip" transform="translate(0 -73) scale(1 .26)"/>
+    </g>
+    <g id="propChip">
+      <circle cx="-6" cy="2" r="33" stroke="#15132d" stroke-width="3"/>
+      <path fill="#ffd696" d="M-37-6-27-13V-6L-37 3ZM-31 18-24 13-20 20-26 24Z"/>
+      <use xlink:href="#chip"/>
+    </g>
+    <g id="wheelStakes">
+      <use xlink:href="#tallPile" fill="url(#irisPaint)" transform="translate(143 396) scale(.95)"/>
+      <use xlink:href="#shortPile" fill="url(#jadePaint)" transform="translate(198 406) scale(.89)"/>
+      <use xlink:href="#propChip" fill="url(#rubyPaint)" transform="translate(151 381) rotate(14) scale(.86 1)"/>
+    </g>
+    <g id="cardStakes">
+      <use xlink:href="#tallPile" fill="url(#rubyPaint)" transform="translate(2018 399) scale(1.01)"/>
+      <use xlink:href="#shortPile" fill="url(#jadePaint)" transform="translate(1956 408) scale(1.04)"/>
+      <use xlink:href="#propChip" fill="url(#irisPaint)" transform="translate(2008 382) rotate(19) scale(.9 1)"/>
+      <use xlink:href="#shortPile" fill="url(#rubyPaint)" transform="translate(1745 403) scale(.94)"/>
+      <use xlink:href="#propChip" fill="url(#jadePaint)" transform="translate(1790 380) rotate(-16) scale(.85 .99)"/>
+    </g>
+    <g id="bankStakes">
+      <ellipse fill="url(#cast)" cx="606" cy="511" rx="86" ry="16"/>
+      <use xlink:href="#shortPile" fill="url(#jadePaint)" transform="translate(584 506) scale(.88)"/>
+      <use xlink:href="#propChip" fill="url(#rubyPaint)" transform="translate(626 487) rotate(-18) scale(.73 .82)"/>
+      <ellipse fill="url(#cast)" cx="1558" cy="510" rx="81" ry="16"/>
+      <use xlink:href="#tallPile" fill="url(#rubyPaint)" transform="translate(1568 504) scale(.76)"/>
+      <use xlink:href="#shortPile" fill="url(#irisPaint)" transform="translate(1529 514) scale(.83)"/>
+    </g>
+    <g id="footGlow" opacity=".23">
+      <ellipse fill="url(#violetLight)" cx="537" cy="496" rx="156" ry="53"/>
+      <ellipse fill="url(#pinkLight)" cx="704" cy="499" rx="176" ry="52"/>
+      <ellipse fill="url(#goldLight)" cx="1080" cy="514" rx="331" ry="37"/>
+      <ellipse fill="url(#coolLight)" cx="1449" cy="500" rx="151" ry="51"/>
+      <ellipse fill="url(#pinkLight)" cx="1611" cy="501" rx="141" ry="49"/>
+    </g>
+    <linearGradient id="houseLights" x2="0" y2="1">
+      <stop stop-color="#100e2b" stop-opacity=".21"/>
+      <stop offset=".84" stop-color="#140e32" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#140e32" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#palace)" d="M0 0H2160V495H0Z"/>
+  <path fill="url(#lacquer)" d="M0 388H2160V495H0Z"/>
+  <path fill="url(#brass)" d="M0 376H2160V394H0ZM0 474H2160V485H0Z"/>
+  <use xlink:href="#palaceWing"/>
+  <use xlink:href="#palaceWing" transform="translate(2160 0) scale(-1 1)"/>
+  <g transform="translate(268 157)" fill="none">
+    <circle r="129" fill="url(#pinkLight)" opacity=".8"/>
+    <use xlink:href="#heart" stroke="#451038" stroke-width="17"/>
+    <use xlink:href="#heart" stroke="#ff2a7a" stroke-width="11"/>
+    <use xlink:href="#heart" stroke="#ffbec9" stroke-width="4.8"/>
+  </g>
+  <g transform="translate(1892 146)" fill="none">
+    <circle r="116" fill="url(#violetLight)" opacity=".88"/>
+    <use xlink:href="#club" stroke="#141038" stroke-width="17"/>
+    <use xlink:href="#club" stroke="#6372fa" stroke-width="11"/>
+    <use xlink:href="#club" stroke="#86f4ff" stroke-width="4.8"/>
+  </g>
+  <use xlink:href="jewelry.svg#marble"/>
+  <use xlink:href="#footGlow"/>
+  <use xlink:href="#cardTable" x="277"/>
+  <use xlink:href="#cardTable" x="1883"/>
+  <use xlink:href="#roulette"/>
+  <use xlink:href="#cards"/>
+  <use xlink:href="#wheelStakes"/>
+  <use xlink:href="#cardStakes"/>
+  <use xlink:href="#starGame"/>
+  <use xlink:href="#heartGame"/>
+  <path fill="url(#houseLights)" d="M0 0H2160V518H0Z"/>
+  <use xlink:href="#theatre"/>
+  <use xlink:href="#cherryGame"/>
+  <use xlink:href="#bellGame"/>
+  <use xlink:href="#bankStakes"/>
+  <path fill="url(#vignette)" d="M0 0H2160V900H0Z"/>
+</svg>

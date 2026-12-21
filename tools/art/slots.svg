@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 430 360" stroke="#281332" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="metal" x1=".15" y1="0" x2=".42" y2="1">
+      <stop stop-color="#ff9e25"/><stop offset=".18" stop-color="#fff8a0"/><stop offset=".33" stop-color="#ffbd22"/>
+      <stop offset=".44" stop-color="#f78016"/><stop offset=".62" stop-color="#ffde47"/><stop offset=".84" stop-color="#ffb02b"/>
+      <stop offset="1" stop-color="#e65a15"/>
+    </linearGradient>
+    <linearGradient id="red" x2="0" y2="1">
+      <stop stop-color="#ff7762"/><stop offset=".4" stop-color="#fa3f53"/><stop offset="1" stop-color="#b51255"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".04" y2="1">
+      <stop stop-color="#b0839b"/><stop offset=".24" stop-color="#ffefcc"/><stop offset=".54" stop-color="#fffde9"/><stop offset="1" stop-color="#e28f77"/>
+    </linearGradient>
+    <g id="reel">
+      <rect width="81" height="110" rx="10" fill="url(#paper)" stroke-width="6"/>
+      <path d="M10 23H70V42Q51 61 51 90H24Q22 63 44 44H29V51H10Z" fill="url(#red)" stroke="#7c1e3b" stroke-width="4"/>
+      <path d="M19 30H47" stroke="#ffb774" stroke-width="5"/>
+    </g>
+    <g id="bulb"><circle r="9" stroke="#833423" stroke-width="4" fill="#ffcf33"/><circle cy="-2" r="6" stroke="none" fill="#fffcd1"/></g>
+    <g id="piece">
+      <ellipse rx="32" ry="17" fill="#e46a17" stroke-width="7"/>
+      <ellipse cy="-8" rx="32" ry="14" fill="#ffd62e" stroke-width="6"/>
+      <ellipse cy="-8" rx="22" ry="8" fill="#ed8c13" stroke="#fff394" stroke-width="3"/>
+    </g>
+  </defs>
+  <path d="M331 201H376L387 102" stroke-width="30" fill="none"/>
+  <path d="M331 201H376L387 102" stroke="#ffb42f" stroke-width="13" fill="none"/>
+  <circle cx="389" cy="88" r="31" fill="url(#red)"/>
+  <path d="M373 86Q375 76 384 74" fill="none" stroke="#ffdfac" stroke-width="8"/>
+  <path d="M41 278V99Q41 74 74 74Q105 21 199 21Q291 21 323 74Q352 74 352 106V278Z" fill="url(#metal)" stroke-width="15"/>
+  <path d="M81 92Q109 40 196 40Q275 40 314 92Z" fill="url(#red)" stroke-width="7"/>
+  <use xlink:href="#bulb" x="112" y="77"/><use xlink:href="#bulb" x="139" y="62"/>
+  <use xlink:href="#bulb" x="252" y="62"/><use xlink:href="#bulb" x="280" y="77"/>
+  <path d="M196 9L211 34 241 38 221 62 225 92 196 80 167 92 172 61 151 38 181 34Z" fill="url(#metal)" stroke-width="8"/>
+  <path d="M196 24L195 55 168 44 186 42Z" stroke="none" fill="#fff9b7"/>
+  <rect x="54" y="98" width="285" height="148" rx="23" fill="#783039" stroke-width="8"/>
+  <rect x="62" y="106" width="269" height="128" rx="19" stroke="#fffda6" stroke-width="4" fill="#27163c"/>
+  <use xlink:href="#reel" x="72" y="116"/>
+  <use xlink:href="#reel" x="156" y="116"/>
+  <use xlink:href="#reel" x="240" y="116"/>
+  <path d="M35 249H357L374 287V327H19V287Z" fill="url(#metal)" stroke-width="13"/>
+  <path d="M34 284H357" stroke="#fff6ad" stroke-width="6"/>
+  <rect x="110" y="263" width="167" height="29" rx="12" fill="#392034" stroke-width="7"/>
+  <path d="M152 310H231M299 269H338M46 269H84" stroke="#a73b23" stroke-width="9"/>
+  <use xlink:href="#piece" x="323" y="327"/><use xlink:href="#piece" x="329" y="309"/>
+  <use xlink:href="#piece" x="75" y="323"/><use xlink:href="#piece" x="108" y="330"/>
+  <use xlink:href="#piece" x="268" y="333"/>
+  <path fill="#fffde2" stroke="none" d="M74 32Q79 82 116 86Q77 90 74 135Q69 90 33 86Q70 82 74 32 M309 193Q312 228 340 233Q312 237 309 272Q305 236 277 233Q305 230 309 193"/>
+</svg>

@@ -1,0 +1,10 @@
+.godot/
+.DS_Store
+build/*
+!build/.gdignore
+android/
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+__pycache__/
